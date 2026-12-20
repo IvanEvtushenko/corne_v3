@@ -38,8 +38,8 @@
         // ──────────────────────────────── BASE ────────────────────────────────
         // ┌─────┬─────┬─────┬─────┬─────┬─────┐    ┌─────┬─────┬─────┬─────┬─────┬─────┐
         // │ ESC │  Q  │  W  │  E  │  R  │  T  │    │  Y  │  U  │  I  │  O  │  P  │BSPC │
-        // │ TAB │  A  │  S  │  D  │  F  │  G  │    │  H  │  J  │  K  │  L  │  ;  │  '  │
-        // │LCTL │  Z  │  X  │  C  │  V  │  B  │    │  N  │  M  │  ,  │  .  │  /  │ GUI │
+        // │ CMD │  A  │  S  │  D  │  F  │  G  │    │  H  │  J  │  K  │  L  │  ;  │  '  │
+        // │LCTL │  Z  │  X  │  C  │  V  │  B  │    │  N  │  M  │  ,  │  .  │  /  │ TAB │
         // └─────┴─────┴─────┼─────┼─────┼─────┤    ├─────┼─────┼─────┼─────┴─────┴─────┘
         //                   │RSFT │ NAV │ SPC │    │ ENT │ SYM │ ALT │
         //                   └─────┴─────┴─────┘    └─────┴─────┴─────┘
@@ -47,16 +47,16 @@
             display-name = "Base";
             bindings = <
 &kp ESC      &kp Q        &kp W        &kp E        &kp R        &kp T            &kp Y        &kp U        &kp I        &kp O        &kp P        &kp BSPC
-&kp TAB      &kp A        &kp S        &kp D        &kp F        &kp G            &kp H        &kp J        &kp K        &kp L        &kp SEMI     &kp SQT
-&kp LCTRL    &kp Z        &kp X        &kp C        &kp V        &kp B            &kp N        &kp M        &kp COMMA    &kp DOT      &kp FSLH     &kp LGUI
+&kp LGUI     &kp A        &kp S        &kp D        &kp F        &kp G            &kp H        &kp J        &kp K        &kp L        &kp SEMI     &kp SQT
+&kp LCTRL    &kp Z        &kp X        &kp C        &kp V        &kp B            &kp N        &kp M        &kp COMMA    &kp DOT      &kp FSLH     &kp TAB
                                        &kp RSHFT    &mo NAV      &kp SPACE        &kp RET      &mo SYM      &kp LALT
             >;
         };
 
         // ─────────────────────────────── NAVNUM ───────────────────────────────
         // ┌─────┬─────┬─────┬─────┬─────┬─────┐    ┌─────┬─────┬─────┬─────┬─────┬─────┐
-        // │     │  1  │  2  │  3  │  4  │  5  │    │  6  │  7  │  8  │  9  │  0  │ DEL │
-        // │CAPS │     │     │  ↑  │BTAB │     │    │     │HOME │PgUp │PgDn │ END │     │
+        // │     │  1  │  2  │  3  │  4  │  5  │    │  6  │  7  │  8  │  9  │  0  │     │
+        // │     │CAPS │     │  ↑  │BTAB │     │    │     │HOME │PgUp │PgDn │ END │     │
         // │     │     │  ←  │  ↓  │  →  │     │    │     │     │     │     │     │     │
         // └─────┴─────┴─────┼─────┼─────┼─────┤    ├─────┼─────┼─────┼─────┴─────┴─────┘
         //                   │     │     │ SPC │    │ ENT │     │     │
@@ -64,8 +64,8 @@
         NAV {
             display-name = "NavNum";
             bindings = <
-&trans       &kp N1       &kp N2       &kp N3       &kp N4       &kp N5           &kp N6       &kp N7       &kp N8       &kp N9       &kp N0       &kp DEL
-CAPS         &trans       &trans       &kp UP       BTAB         &trans           &trans       &kp HOME     &kp PG_UP    &kp PG_DN    &kp END      &trans
+&trans       &kp N1       &kp N2       &kp N3       &kp N4       &kp N5           &kp N6       &kp N7       &kp N8       &kp N9       &kp N0       &trans
+&trans       CAPS         &trans       &kp UP       BTAB         &trans           &trans       &kp HOME     &kp PG_UP    &kp PG_DN    &kp END      &trans
 &trans       &trans       &kp LEFT     &kp DOWN     &kp RIGHT    &trans           &trans       &trans       &trans       &trans       &trans       &trans
                                        &trans       &trans       &kp SPACE        &kp RET      &trans       &trans
             >;
